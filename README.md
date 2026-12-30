@@ -22,8 +22,12 @@
 | 03 | [3D-конструктор мебели](03-furniture-3d-configurator/) | Параметры кухни → 3D-сцена + раскрой + смета по прайсу цеха | Python, Flask, Three.js | 2 053 строки |
 | 04 | [Lid_AI — радар лидов](04-lid-ai/) | Сообщения из Telegram-чатов → оценка по 4 профилям услуг → карточка лида | Python, Telethon, LLM, SQLite, pytest | 3 993 строки, 8 тест-модулей |
 | 05 | [Голосовой ассистент](05-family-voice-assistant/) | Расписание ребёнка, будильник и напоминания голосом | Python, TTS, Windows Task Scheduler | 487 строк |
+| 06 | [n8n: автоматизация на своём железе](06-n8n-automation/) | Курс ЦБ → Telegram, расчёт себестоимости в таблице, разбор LLM-шаблона | n8n 2.44.6, Docker, WSL2, Google Sheets | 3 сценария |
+| 07 | [Мини-RAG по своим документам](07-rag-mini/) | Ответы по 8 документам со ссылкой на источник; Hit@3 92,3%, MRR 0,923 | Python, embeddings, реранк, LLM-судья | 15 вопросов, 7 моделей |
+| 08 | [LangGraph-агент маржи](08-langgraph-margin-agent/) | «Брать товар из Китая или нет»: маржа и порог считает код, LLM — только текст | Python, LangGraph, Decimal | 8 узлов, 17 тестов |
+| 09 | [Telegram-боты](09-telegram-bots/) | Смета из раскроя в `.xlsx`, FSM-анкета заявок, черновики ответов на отзывы | Python, aiogram 3, Bot API | 3 бота |
 
-Итого: **~9 200 строк** Python в пяти законченных системах.
+Итого: **~9 200 строк** Python в пяти законченных системах (01–05) плюс четыре ИИ-проекта 2026 года (06–09).
 
 ---
 
@@ -54,7 +58,7 @@ Wildberries отвечает 429 и блокирует за частые зап�
 
 **Языки:** Python 3.11 (основной), JavaScript, Bash, SQL
 **Telegram:** aiogram 3, Telethon, Bot API
-**LLM:** OpenAI-совместимые API (DeepSeek, OpenRouter), tool use, RAG, промт-инжиниринг
+**LLM:** OpenAI-совместимые API (DeepSeek, OpenRouter), Claude API, tool use / function calling, RAG (chunking, embeddings, реранк, Hit@3 и MRR), LangGraph, LangChain, промт-инжиниринг
 **Данные:** SQLite, openpyxl/pandas, YAML-конфиги, парсинг выгрузок маркетплейсов
 **Веб:** Flask, Three.js
 **Инфраструктура:** Docker, WSL2, n8n, Linux VPS (systemd), Git
@@ -69,6 +73,10 @@ Wildberries отвечает 429 и блокирует за частые зап�
 03-furniture-3d-configurator/ параметрическое ядро + расчёт + API
 04-lid-ai/                  пайплайн классификации лидов (с тестами)
 05-family-voice-assistant/  голосовые сценарии
+06-n8n-automation/          сценарии n8n: курс ЦБ, себестоимость
+07-rag-mini/                мини-RAG: корпус, метрики, сравнение моделей
+08-langgraph-margin-agent/  агент «брать товар или нет» по марже
+09-telegram-bots/           боты: смета, FSM-анкета, ответы на отзывы
 ```
 
 В каждом каталоге `README.md` (задача → решение → как устроено) и `src/` с исходниками.
