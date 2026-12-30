@@ -31,6 +31,23 @@
 
 ---
 
+## Все направления: дашборд проектов 2026–2027
+
+Кроме готовых кейсов выше, в работе ещё несколько направлений — цифры готовности те же,
+что на внутреннем дашборде (29.12.2026).
+
+| Проект | Что делает | Готовность | Код |
+|---|---|---|---|
+| [Бот курсов](https://github.com/druzhininige-dotcom/kursy-bot) | Telegram-бот набора группы на пилот: воронка, анкета, оплата, выдача материалов курса | 100% — ждёт проверки | aiogram 3, SQLite |
+| [Connector — кабинет клиента](https://github.com/druzhininige-dotcom/connector-platform) | Telegram Mini App + API: лиды, статусы, отчёты клиента | 100% — готова | FastAPI, HTML/JS |
+| [Connector — агент](https://github.com/druzhininige-dotcom/connector-ai-agency) | Демо-стенд агентства ИИ-агентов: лендинг, калькулятор, живой агент на DeepSeek, заявки в таблицу | 85% — тестим | Python, LLM |
+| [Бот крипто](https://github.com/druzhininige-dotcom/hermes-invest-api) | Сигналы по рынку: API, дашборд, статистика и бэктест | 60% | FastAPI |
+| [Проект «Кухня»](https://github.com/druzhininige-dotcom/mebel-k3d) | Проектирование квартиры и мебели: 3D-конструктор, расчёт по раскрою | 45% | JS, Python |
+| [Игры на ставки](https://github.com/druzhininige-dotcom/pvp-skill-demo) | Скилл-игры для платформы соревнований: математика, демо | 40% | Python |
+| [MD5-чекер](https://github.com/druzhininige-dotcom/hash-checker) | Хеш-чекер: MD5, SHA, CRC32 для текста и файлов до 200 МБ (PWA/APK), ТЗ на подписку | 25% | JS |
+
+Сами цифры собирает дашборд: [projects-dashboard](https://github.com/druzhininige-dotcom/projects-dashboard).
+
 ## Как я работаю с ИИ — три правила из практики
 
 Это не декларации, они видны в коде каждого проекта.
